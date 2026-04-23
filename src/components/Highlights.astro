@@ -1,0 +1,57 @@
+---
+import { Sunset, Train, Coffee, Building2 } from 'lucide-react';
+
+const highlights = [
+  {
+    title: "Senja di Pantai",
+    desc: "Menikmati senja di Pantai Sine bareng skuad gacor.",
+    icon: Sunset
+  },
+  {
+    title: "Perjalanan Kereta",
+    desc: "Ngobrol seru sepanjang perjalanan Jawa Timur.",
+    icon: Train
+  },
+  {
+    title: "Nongkrong di Cafe",
+    desc: "Mengunjungi tempat-tempat tersembunyi dan estetik di Kediri dan Tulungagung.",
+    icon: Coffee
+  },
+  {
+    title: "Suasana Kota Malam",
+    desc: "Megahnya monumen SLG yang menerangi malam kita.",
+    icon: Building2
+  }
+];
+---
+
+<section class="bg-sky/10 py-24">
+  <div class="section-container">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-5xl text-dark-brown mb-4">Highlight Perjalanan</h2>
+      <p class="text-dark-brown/70 italic">Momen-momen kita</p>
+    </div>
+
+    <div class="flex overflow-x-auto pb-12 gap-8 no-scrollbar snap-x">
+      {highlights.map((item) => (
+        <div class="min-w-[300px] md:min-w-[400px] snap-center glass-card p-10 flex flex-col items-center text-center">
+          <div class="w-16 h-16 mb-6 text-brown">
+            <item.icon />
+          </div>
+          <h3 class="text-2xl font-bold text-dark-brown mb-4">{item.title}</h3>
+          <p class="text-dark-brown/70 leading-relaxed">{item.desc}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+</style>

@@ -1,0 +1,56 @@
+---
+import { MapPin, Calendar, Sparkles, Train } from 'lucide-react';
+
+const stats = [
+  {
+    title: "Rute",
+    value: "Surabaya → Tulungagung",
+    icon: MapPin,
+    desc: "Surabaya → Kediri → Tulungagung → Kediri → Surabaya"
+  },
+  {
+    title: "Durasi",
+    value: "4 Hari 3 Malam",
+    icon: Calendar,
+    desc: "24 – 27 Mei 2026"
+  },
+  {
+    title: "Tipe Trip",
+    value: "Healing",
+    icon: Sparkles,
+    desc: "Santai, Eksplorasi, dan Kebersamaan bareng warkop gacor"
+  },
+  {
+    title: "Transportasi",
+    value: "Kereta & Lokal",
+    icon: Train,
+    desc: "Perjalanan kereta & transportasi lokal"
+  }
+];
+---
+
+<section id="overview" class="section-container">
+  <div class="text-center mb-16">
+    <h2 class="text-3xl md:text-5xl text-dark-brown mb-4">Ringkasan Perjalanan</h2>
+    <div class="w-24 h-1 bg-brown mx-auto rounded-full"></div>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+    {stats.map((stat) => (
+      <div class="glass-card p-8 transition-all hover:-translate-y-2 group">
+        <div class="w-12 h-12 mb-4 group-hover:scale-125 transition-transform duration-300 text-brown">
+          <stat.icon />
+        </div>
+        <h3 class="text-sm font-medium uppercase tracking-wider text-brown mb-2">
+          {stat.title}
+        </h3>
+        <p class="text-xl font-bold text-dark-brown mb-2">
+          {stat.value}
+        </p>
+        <p class="text-sm text-dark-brown/70 italic">
+          {stat.desc}
+        </p>
+      </div>
+    ))}
+  </div>
+</section>

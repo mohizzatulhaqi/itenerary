@@ -1,0 +1,30 @@
+---
+import BaseLayout from "../layouts/Layout.astro";
+import Navbar from "../components/Navbar.astro";
+import Hero from "../components/Hero.astro";
+import Overview from "../components/Overview.astro";
+import MapSection from "../components/MapSection.astro";
+import Highlights from "../components/Highlights.astro";
+import TravelTips from "../components/TravelTips.astro";
+import Footer from "../components/Footer.astro";
+import GalleryGrid from "../components/GalleryGrid";
+import ItineraryTimeline from "../components/ItineraryTimeline";
+import PackingChecklist from "../components/PackingChecklist";
+import ScrollReveal from "../components/ScrollReveal.astro";
+---
+
+<BaseLayout title="Itinerary Warkop Gacor">
+	<Navbar />
+	<main>
+		<Hero />
+		<Overview />
+		<MapSection />
+		<ItineraryTimeline client:load />
+		<Highlights />
+		<GalleryGrid client:load />
+		<PackingChecklist client:load />
+		<TravelTips />
+		<Footer />
+	</main>
+	<ScrollReveal />
+</BaseLayout>
